@@ -10,7 +10,7 @@ Matches should be specified like so:
 Quals 1, Red alliance: "Q1R"
 Quarters 2 Match 1, Blue alliance: "QU2M1B"
 Semis 3 Match 3, Red alliance: "S3M3R"
-Finals 2, Red alliance: "F2"
+Finals 2, Red alliance: "F2"```
 
 Here's an example file:
 
