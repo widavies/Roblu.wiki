@@ -10,13 +10,14 @@ Matches should be specified like so:
 Quals 1, Red alliance: "Q1R"
 Quarters 2 Match 1, Blue alliance: "QU2M1B"
 Semis 3 Match 3, Red alliance: "S3M3R"
-Finals 2, Red alliance: "F2"```
+Finals 2, Red alliance: "F2"
 
 Here's an example file:
 
 ```CyBears,4859,Q1R,Q5B,Q7R,Q10B,S3M3B
 Boneyard,2682,Q1B,Q6B,Q8R,F4B
-Team Rush,27,Q2R,Q3R,Q4B,Q10B,Q15R,QU3M2B```
+Team Rush,27,Q2R,Q3R,Q4B,Q10B,Q15R,QU3M2B
+```
 
 When you're ready, head into event settings and use the "Manual schedule importer."
 
