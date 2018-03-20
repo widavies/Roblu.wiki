@@ -20,7 +20,7 @@ Boneyard,2682,Q1B,Q6B,Q8R,F4B
 Team Rush,27,Q2R,Q3R,Q4B,Q10B,Q15R,QU3M2B
 ```
 
-When you're ready, head into event settings and use the "Manual schedule importer."
+When you're ready, head into event settings and use the "Manual schedule importer." Select the file that you created (.txt).
 
 When the API comes back online, just use the "TBA sync" button in event settings to make sure all teams and matches get imported into your team.
 
